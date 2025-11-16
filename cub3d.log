@@ -1,0 +1,1316 @@
+[2025-11-04 23:42:10] [INFO] Log file opened: cub3d.log
+[2025-11-04 23:42:10] [INFO] === Cub3D Started ===
+[2025-11-04 23:42:10] [INFO] Map file: maps/map.cub
+[2025-11-04 23:42:10] [INFO] Initializing game...
+[2025-11-04 23:42:10] [INFO] SDL_image initialized successfully
+[2025-11-04 23:42:10] [INFO] Loading map from: maps/map.cub
+[2025-11-04 23:42:10] [INFO] Map dimensions: 61x75
+[2025-11-04 23:42:10] [INFO] Map validation passed
+[2025-11-04 23:42:10] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-04 23:42:10] [INFO] Map loaded successfully
+[2025-11-04 23:42:10] [INFO] Local player initialized
+[2025-11-04 23:42:10] [INFO] Camera initialized and attached to local player
+[2025-11-04 23:42:10] [INFO] Initializing SDL renderer...
+[2025-11-04 23:42:10] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-04 23:42:10] [INFO] Renderer initialized successfully
+[2025-11-04 23:42:10] [INFO] Loading textures...
+[2025-11-04 23:42:10] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-04 23:42:11] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-04 23:42:11] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-04 23:42:11] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-04 23:42:11] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-04 23:42:11] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-04 23:42:11] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-04 23:42:11] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-04 23:42:11] [INFO] All textures loaded successfully
+[2025-11-04 23:42:11] [INFO] All textures loaded successfully
+[2025-11-04 23:42:11] [INFO] Input handler initialized
+[2025-11-04 23:42:11] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-04 23:42:11] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:42:11] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-04 23:42:11] [INFO] Item added to manager: Key
+[2025-11-04 23:42:11] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-04 23:42:11] [INFO] Item added to manager: Treasure
+[2025-11-04 23:42:11] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-04 23:42:11] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:42:11] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-04 23:42:11] [INFO] Item added to manager: Treasure
+[2025-11-04 23:42:11] [INFO] Spawned 5 test items around player
+[2025-11-04 23:42:11] [INFO] Player at (5.000000, 2.000000)
+[2025-11-04 23:42:11] [INFO] ItemManager initialized with example items
+[2025-11-04 23:42:11] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-04 23:42:11] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-04 23:42:11] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-04 23:42:11] [INFO] Spawned 3 example players
+[2025-11-04 23:42:11] [INFO] PlayerManager initialized with example players
+[2025-11-04 23:42:11] [INFO] Game initialization complete!
+[2025-11-04 23:42:11] [INFO] Game initialized successfully
+[2025-11-04 23:42:11] [INFO] Starting game loop
+[2025-11-04 23:42:19] [INFO] Player collected item: Treasure
+[2025-11-04 23:42:19] [INFO] Treasure collected! Points: 100
+[2025-11-04 23:42:27] [INFO] Player collected item: Key
+[2025-11-04 23:42:27] [INFO] Key collected! ID: 1 for door: red_door
+[2025-11-04 23:42:29] [INFO] Game ended successfully
+[2025-11-04 23:42:29] [INFO] Closing log file
+[2025-11-04 23:45:06] [INFO] Log file opened: cub3d.log
+[2025-11-04 23:45:06] [INFO] === Cub3D Started ===
+[2025-11-04 23:45:06] [INFO] Map file: maps/map.cub
+[2025-11-04 23:45:06] [INFO] Initializing game...
+[2025-11-04 23:45:06] [INFO] SDL_image initialized successfully
+[2025-11-04 23:45:06] [INFO] Loading map from: maps/map.cub
+[2025-11-04 23:45:06] [INFO] Map dimensions: 61x75
+[2025-11-04 23:45:06] [INFO] Map validation passed
+[2025-11-04 23:45:06] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-04 23:45:06] [INFO] Map loaded successfully
+[2025-11-04 23:45:06] [INFO] Local player initialized
+[2025-11-04 23:45:06] [INFO] Camera initialized and attached to local player
+[2025-11-04 23:45:06] [INFO] Initializing SDL renderer...
+[2025-11-04 23:45:07] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-04 23:45:07] [INFO] Renderer initialized successfully
+[2025-11-04 23:45:07] [INFO] Loading textures...
+[2025-11-04 23:45:07] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-04 23:45:07] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-04 23:45:07] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-04 23:45:07] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-04 23:45:07] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-04 23:45:07] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-04 23:45:07] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-04 23:45:07] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-04 23:45:07] [INFO] All textures loaded successfully
+[2025-11-04 23:45:07] [INFO] All textures loaded successfully
+[2025-11-04 23:45:07] [INFO] Input handler initialized
+[2025-11-04 23:45:07] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-04 23:45:07] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:45:07] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-04 23:45:07] [INFO] Item added to manager: Key
+[2025-11-04 23:45:07] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-04 23:45:07] [INFO] Item added to manager: Treasure
+[2025-11-04 23:45:07] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-04 23:45:07] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:45:07] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-04 23:45:07] [INFO] Item added to manager: Treasure
+[2025-11-04 23:45:07] [INFO] Spawned 5 test items around player
+[2025-11-04 23:45:07] [INFO] Player at (5.000000, 2.000000)
+[2025-11-04 23:45:07] [INFO] ItemManager initialized with example items
+[2025-11-04 23:45:07] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-04 23:45:07] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-04 23:45:07] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-04 23:45:07] [INFO] Spawned 3 example players
+[2025-11-04 23:45:07] [INFO] PlayerManager initialized with example players
+[2025-11-04 23:45:07] [INFO] Game initialization complete!
+[2025-11-04 23:45:07] [INFO] Game initialized successfully
+[2025-11-04 23:45:07] [INFO] Starting game loop
+[2025-11-04 23:45:12] [INFO] Player collected item: Health Pack
+[2025-11-04 23:45:12] [INFO] HealthPack collected! Healing: 25
+[2025-11-04 23:45:15] [INFO] Player collected item: Treasure
+[2025-11-04 23:45:15] [INFO] Treasure collected! Points: 100
+[2025-11-04 23:45:18] [INFO] Game ended successfully
+[2025-11-04 23:45:18] [INFO] Closing log file
+[2025-11-04 23:46:10] [INFO] Log file opened: cub3d.log
+[2025-11-04 23:46:10] [INFO] === Cub3D Started ===
+[2025-11-04 23:46:10] [INFO] Map file: maps/map.cub
+[2025-11-04 23:46:10] [INFO] Initializing game...
+[2025-11-04 23:46:10] [INFO] SDL_image initialized successfully
+[2025-11-04 23:46:10] [INFO] Loading map from: maps/map.cub
+[2025-11-04 23:46:10] [INFO] Map dimensions: 61x75
+[2025-11-04 23:46:10] [INFO] Map validation passed
+[2025-11-04 23:46:10] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-04 23:46:10] [INFO] Map loaded successfully
+[2025-11-04 23:46:10] [INFO] Local player initialized
+[2025-11-04 23:46:10] [INFO] Camera initialized and attached to local player
+[2025-11-04 23:46:10] [INFO] Initializing SDL renderer...
+[2025-11-04 23:46:10] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-04 23:46:10] [INFO] Renderer initialized successfully
+[2025-11-04 23:46:10] [INFO] Loading textures...
+[2025-11-04 23:46:10] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-04 23:46:10] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-04 23:46:10] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-04 23:46:10] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-04 23:46:10] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-04 23:46:10] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-04 23:46:10] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-04 23:46:10] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-04 23:46:10] [INFO] All textures loaded successfully
+[2025-11-04 23:46:10] [INFO] All textures loaded successfully
+[2025-11-04 23:46:10] [INFO] Input handler initialized
+[2025-11-04 23:46:10] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-04 23:46:10] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:46:10] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-04 23:46:10] [INFO] Item added to manager: Key
+[2025-11-04 23:46:10] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-04 23:46:10] [INFO] Item added to manager: Treasure
+[2025-11-04 23:46:10] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-04 23:46:10] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:46:10] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-04 23:46:10] [INFO] Item added to manager: Treasure
+[2025-11-04 23:46:10] [INFO] Spawned 5 test items around player
+[2025-11-04 23:46:10] [INFO] Player at (5.000000, 2.000000)
+[2025-11-04 23:46:10] [INFO] ItemManager initialized with example items
+[2025-11-04 23:46:10] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-04 23:46:10] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-04 23:46:10] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-04 23:46:10] [INFO] Spawned 3 example players
+[2025-11-04 23:46:10] [INFO] PlayerManager initialized with example players
+[2025-11-04 23:46:10] [INFO] Game initialization complete!
+[2025-11-04 23:46:10] [INFO] Game initialized successfully
+[2025-11-04 23:46:10] [INFO] Starting game loop
+[2025-11-04 23:46:14] [INFO] Game ended successfully
+[2025-11-04 23:46:14] [INFO] Closing log file
+[2025-11-04 23:47:20] [INFO] Log file opened: cub3d.log
+[2025-11-04 23:47:20] [INFO] === Cub3D Started ===
+[2025-11-04 23:47:20] [INFO] Map file: maps/map.cub
+[2025-11-04 23:47:20] [INFO] Initializing game...
+[2025-11-04 23:47:20] [INFO] SDL_image initialized successfully
+[2025-11-04 23:47:20] [INFO] Loading map from: maps/map.cub
+[2025-11-04 23:47:20] [INFO] Map dimensions: 61x75
+[2025-11-04 23:47:20] [INFO] Map validation passed
+[2025-11-04 23:47:20] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-04 23:47:20] [INFO] Map loaded successfully
+[2025-11-04 23:47:20] [INFO] Local player initialized
+[2025-11-04 23:47:20] [INFO] Camera initialized and attached to local player
+[2025-11-04 23:47:20] [INFO] Initializing SDL renderer...
+[2025-11-04 23:47:21] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-04 23:47:21] [INFO] Renderer initialized successfully
+[2025-11-04 23:47:21] [INFO] Loading textures...
+[2025-11-04 23:47:21] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-04 23:47:21] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-04 23:47:21] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-04 23:47:21] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-04 23:47:21] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-04 23:47:21] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-04 23:47:21] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-04 23:47:21] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-04 23:47:21] [INFO] All textures loaded successfully
+[2025-11-04 23:47:21] [INFO] All textures loaded successfully
+[2025-11-04 23:47:21] [INFO] Input handler initialized
+[2025-11-04 23:47:21] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-04 23:47:21] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:47:21] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-04 23:47:21] [INFO] Item added to manager: Key
+[2025-11-04 23:47:21] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-04 23:47:21] [INFO] Item added to manager: Treasure
+[2025-11-04 23:47:21] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-04 23:47:21] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:47:21] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-04 23:47:21] [INFO] Item added to manager: Treasure
+[2025-11-04 23:47:21] [INFO] Spawned 5 test items around player
+[2025-11-04 23:47:21] [INFO] Player at (5.000000, 2.000000)
+[2025-11-04 23:47:21] [INFO] ItemManager initialized with example items
+[2025-11-04 23:47:21] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-04 23:47:21] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-04 23:47:21] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-04 23:47:21] [INFO] Spawned 3 example players
+[2025-11-04 23:47:21] [INFO] PlayerManager initialized with example players
+[2025-11-04 23:47:21] [INFO] Game initialization complete!
+[2025-11-04 23:47:21] [INFO] Game initialized successfully
+[2025-11-04 23:47:21] [INFO] Starting game loop
+[2025-11-04 23:47:24] [INFO] Player collected item: Health Pack
+[2025-11-04 23:47:24] [INFO] HealthPack collected! Healing: 25
+[2025-11-04 23:47:32] [INFO] Player collected item: Treasure
+[2025-11-04 23:47:32] [INFO] Treasure collected! Points: 100
+[2025-11-04 23:47:33] [INFO] Player collected item: Key
+[2025-11-04 23:47:33] [INFO] Key collected! ID: 1 for door: red_door
+[2025-11-04 23:48:07] [INFO] Game ended successfully
+[2025-11-04 23:48:07] [INFO] Closing log file
+[2025-11-04 23:50:53] [INFO] Log file opened: cub3d.log
+[2025-11-04 23:50:53] [INFO] === Cub3D Started ===
+[2025-11-04 23:50:53] [INFO] Map file: maps/map.cub
+[2025-11-04 23:50:53] [INFO] Initializing game...
+[2025-11-04 23:50:53] [INFO] SDL_image initialized successfully
+[2025-11-04 23:50:53] [INFO] Loading map from: maps/map.cub
+[2025-11-04 23:50:53] [INFO] Map dimensions: 61x75
+[2025-11-04 23:50:53] [INFO] Map validation passed
+[2025-11-04 23:50:53] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-04 23:50:53] [INFO] Map loaded successfully
+[2025-11-04 23:50:53] [INFO] Local player initialized
+[2025-11-04 23:50:53] [INFO] Camera initialized and attached to local player
+[2025-11-04 23:50:53] [INFO] Initializing SDL renderer...
+[2025-11-04 23:50:53] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-04 23:50:53] [INFO] Renderer initialized successfully
+[2025-11-04 23:50:53] [INFO] Loading textures...
+[2025-11-04 23:50:53] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-04 23:50:53] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-04 23:50:53] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-04 23:50:53] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-04 23:50:53] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-04 23:50:53] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-04 23:50:53] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-04 23:50:53] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-04 23:50:53] [INFO] All textures loaded successfully
+[2025-11-04 23:50:53] [INFO] All textures loaded successfully
+[2025-11-04 23:50:53] [INFO] Input handler initialized
+[2025-11-04 23:50:53] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-04 23:50:53] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:50:53] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-04 23:50:53] [INFO] Item added to manager: Key
+[2025-11-04 23:50:53] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-04 23:50:53] [INFO] Item added to manager: Treasure
+[2025-11-04 23:50:53] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-04 23:50:53] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:50:53] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-04 23:50:53] [INFO] Item added to manager: Treasure
+[2025-11-04 23:50:53] [INFO] Spawned 5 test items around player
+[2025-11-04 23:50:53] [INFO] Player at (5.000000, 2.000000)
+[2025-11-04 23:50:53] [INFO] ItemManager initialized with example items
+[2025-11-04 23:50:53] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-04 23:50:53] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-04 23:50:53] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-04 23:50:53] [INFO] Spawned 3 example players
+[2025-11-04 23:50:53] [INFO] PlayerManager initialized with example players
+[2025-11-04 23:50:53] [INFO] Game initialization complete!
+[2025-11-04 23:50:53] [INFO] Game initialized successfully
+[2025-11-04 23:50:53] [INFO] Starting game loop
+[2025-11-04 23:50:56] [INFO] Player collected item: Health Pack
+[2025-11-04 23:50:56] [INFO] HealthPack collected! Healing: 25
+[2025-11-04 23:50:58] [INFO] Player collected item: Health Pack
+[2025-11-04 23:50:58] [INFO] HealthPack collected! Healing: 50
+[2025-11-04 23:50:59] [INFO] Player collected item: Treasure
+[2025-11-04 23:50:59] [INFO] Treasure collected! Points: 100
+[2025-11-04 23:50:59] [INFO] Player collected item: Key
+[2025-11-04 23:50:59] [INFO] Key collected! ID: 1 for door: red_door
+[2025-11-04 23:51:07] [INFO] Game ended successfully
+[2025-11-04 23:51:07] [INFO] Closing log file
+[2025-11-04 23:52:37] [INFO] Log file opened: cub3d.log
+[2025-11-04 23:52:37] [INFO] === Cub3D Started ===
+[2025-11-04 23:52:37] [INFO] Map file: maps/map.cub
+[2025-11-04 23:52:37] [INFO] Initializing game...
+[2025-11-04 23:52:37] [INFO] SDL_image initialized successfully
+[2025-11-04 23:52:37] [INFO] Loading map from: maps/map.cub
+[2025-11-04 23:52:37] [INFO] Map dimensions: 61x75
+[2025-11-04 23:52:37] [INFO] Map validation passed
+[2025-11-04 23:52:37] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-04 23:52:37] [INFO] Map loaded successfully
+[2025-11-04 23:52:37] [INFO] Local player initialized
+[2025-11-04 23:52:37] [INFO] Camera initialized and attached to local player
+[2025-11-04 23:52:37] [INFO] Initializing SDL renderer...
+[2025-11-04 23:52:37] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-04 23:52:37] [INFO] Renderer initialized successfully
+[2025-11-04 23:52:37] [INFO] Loading textures...
+[2025-11-04 23:52:37] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-04 23:52:37] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-04 23:52:37] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-04 23:52:37] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-04 23:52:37] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-04 23:52:37] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-04 23:52:37] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-04 23:52:37] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-04 23:52:37] [INFO] All textures loaded successfully
+[2025-11-04 23:52:37] [INFO] All textures loaded successfully
+[2025-11-04 23:52:37] [INFO] Input handler initialized
+[2025-11-04 23:52:37] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-04 23:52:37] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:52:37] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-04 23:52:37] [INFO] Item added to manager: Key
+[2025-11-04 23:52:37] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-04 23:52:37] [INFO] Item added to manager: Treasure
+[2025-11-04 23:52:37] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-04 23:52:37] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:52:37] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-04 23:52:37] [INFO] Item added to manager: Treasure
+[2025-11-04 23:52:37] [INFO] Spawned 5 test items around player
+[2025-11-04 23:52:37] [INFO] Player at (5.000000, 2.000000)
+[2025-11-04 23:52:37] [INFO] ItemManager initialized with example items
+[2025-11-04 23:52:37] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-04 23:52:37] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-04 23:52:37] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-04 23:52:37] [INFO] Spawned 3 example players
+[2025-11-04 23:52:37] [INFO] PlayerManager initialized with example players
+[2025-11-04 23:52:37] [INFO] Game initialization complete!
+[2025-11-04 23:52:37] [INFO] Game initialized successfully
+[2025-11-04 23:52:37] [INFO] Starting game loop
+[2025-11-04 23:52:39] [INFO] Player collected item: Health Pack
+[2025-11-04 23:52:39] [INFO] HealthPack collected! Healing: 25
+[2025-11-04 23:52:41] [INFO] Game ended successfully
+[2025-11-04 23:52:41] [INFO] Closing log file
+[2025-11-04 23:53:00] [INFO] Log file opened: cub3d.log
+[2025-11-04 23:53:00] [INFO] === Cub3D Started ===
+[2025-11-04 23:53:00] [INFO] Map file: maps/map.cub
+[2025-11-04 23:53:00] [INFO] Initializing game...
+[2025-11-04 23:53:00] [INFO] SDL_image initialized successfully
+[2025-11-04 23:53:00] [INFO] Loading map from: maps/map.cub
+[2025-11-04 23:53:00] [INFO] Map dimensions: 61x75
+[2025-11-04 23:53:00] [INFO] Map validation passed
+[2025-11-04 23:53:00] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-04 23:53:00] [INFO] Map loaded successfully
+[2025-11-04 23:53:00] [INFO] Local player initialized
+[2025-11-04 23:53:00] [INFO] Camera initialized and attached to local player
+[2025-11-04 23:53:00] [INFO] Initializing SDL renderer...
+[2025-11-04 23:53:00] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-04 23:53:00] [INFO] Renderer initialized successfully
+[2025-11-04 23:53:00] [INFO] Loading textures...
+[2025-11-04 23:53:00] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-04 23:53:00] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-04 23:53:00] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-04 23:53:00] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-04 23:53:00] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-04 23:53:00] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-04 23:53:00] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-04 23:53:00] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-04 23:53:00] [INFO] All textures loaded successfully
+[2025-11-04 23:53:00] [INFO] All textures loaded successfully
+[2025-11-04 23:53:00] [INFO] Input handler initialized
+[2025-11-04 23:53:00] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-04 23:53:00] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:53:00] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-04 23:53:00] [INFO] Item added to manager: Key
+[2025-11-04 23:53:00] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-04 23:53:00] [INFO] Item added to manager: Treasure
+[2025-11-04 23:53:00] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-04 23:53:00] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:53:00] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-04 23:53:00] [INFO] Item added to manager: Treasure
+[2025-11-04 23:53:00] [INFO] Spawned 5 test items around player
+[2025-11-04 23:53:00] [INFO] Player at (5.000000, 2.000000)
+[2025-11-04 23:53:00] [INFO] ItemManager initialized with example items
+[2025-11-04 23:53:00] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-04 23:53:00] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-04 23:53:00] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-04 23:53:00] [INFO] Spawned 3 example players
+[2025-11-04 23:53:00] [INFO] PlayerManager initialized with example players
+[2025-11-04 23:53:00] [INFO] Game initialization complete!
+[2025-11-04 23:53:00] [INFO] Game initialized successfully
+[2025-11-04 23:53:00] [INFO] Starting game loop
+[2025-11-04 23:53:02] [INFO] Game ended successfully
+[2025-11-04 23:53:02] [INFO] Closing log file
+[2025-11-04 23:56:00] [INFO] Log file opened: cub3d.log
+[2025-11-04 23:56:00] [INFO] === Cub3D Started ===
+[2025-11-04 23:56:00] [INFO] Map file: maps/map.cub
+[2025-11-04 23:56:00] [INFO] Initializing game...
+[2025-11-04 23:56:00] [INFO] SDL_image initialized successfully
+[2025-11-04 23:56:00] [INFO] Loading map from: maps/map.cub
+[2025-11-04 23:56:00] [INFO] Map dimensions: 61x75
+[2025-11-04 23:56:00] [INFO] Map validation passed
+[2025-11-04 23:56:00] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-04 23:56:00] [INFO] Map loaded successfully
+[2025-11-04 23:56:00] [INFO] Local player initialized
+[2025-11-04 23:56:00] [INFO] Camera initialized and attached to local player
+[2025-11-04 23:56:00] [INFO] Initializing SDL renderer...
+[2025-11-04 23:56:01] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-04 23:56:01] [INFO] Renderer initialized successfully
+[2025-11-04 23:56:01] [INFO] Loading textures...
+[2025-11-04 23:56:01] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-04 23:56:01] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-04 23:56:01] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-04 23:56:01] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-04 23:56:01] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-04 23:56:01] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-04 23:56:01] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-04 23:56:01] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-04 23:56:01] [INFO] All textures loaded successfully
+[2025-11-04 23:56:01] [INFO] All textures loaded successfully
+[2025-11-04 23:56:01] [INFO] Input handler initialized
+[2025-11-04 23:56:01] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-04 23:56:01] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:56:01] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-04 23:56:01] [INFO] Item added to manager: Key
+[2025-11-04 23:56:01] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-04 23:56:01] [INFO] Item added to manager: Treasure
+[2025-11-04 23:56:01] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-04 23:56:01] [INFO] Item added to manager: Health Pack
+[2025-11-04 23:56:01] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-04 23:56:01] [INFO] Item added to manager: Treasure
+[2025-11-04 23:56:01] [INFO] Spawned 5 test items around player
+[2025-11-04 23:56:01] [INFO] Player at (5.000000, 2.000000)
+[2025-11-04 23:56:01] [INFO] ItemManager initialized with example items
+[2025-11-04 23:56:01] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-04 23:56:01] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-04 23:56:01] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-04 23:56:01] [INFO] Spawned 3 example players
+[2025-11-04 23:56:01] [INFO] PlayerManager initialized with example players
+[2025-11-04 23:56:01] [INFO] Game initialization complete!
+[2025-11-04 23:56:01] [INFO] Game initialized successfully
+[2025-11-04 23:56:01] [INFO] Starting game loop
+[2025-11-04 23:56:03] [INFO] Game ended successfully
+[2025-11-04 23:56:03] [INFO] Closing log file
+[2025-11-05 00:05:42] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:05:42] [INFO] === Cub3D Started ===
+[2025-11-05 00:05:42] [INFO] Map file: maps/map.cub
+[2025-11-05 00:05:42] [INFO] Initializing game...
+[2025-11-05 00:05:42] [INFO] SDL_image initialized successfully
+[2025-11-05 00:05:42] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:05:42] [INFO] Map dimensions: 61x75
+[2025-11-05 00:05:42] [INFO] Map validation passed
+[2025-11-05 00:05:42] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:05:42] [INFO] Map loaded successfully
+[2025-11-05 00:05:42] [INFO] Local player initialized
+[2025-11-05 00:05:42] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:05:42] [INFO] Initializing SDL renderer...
+[2025-11-05 00:05:42] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:05:42] [INFO] Renderer initialized successfully
+[2025-11-05 00:05:42] [INFO] Loading textures...
+[2025-11-05 00:05:42] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:05:42] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:05:42] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:05:42] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:05:42] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:05:42] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:05:42] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:05:42] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:05:42] [INFO] All textures loaded successfully
+[2025-11-05 00:05:42] [INFO] All textures loaded successfully
+[2025-11-05 00:05:42] [INFO] Input handler initialized
+[2025-11-05 00:05:42] [INFO] ItemManager initialized with example items
+[2025-11-05 00:05:42] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:05:42] [INFO] Game initialization complete!
+[2025-11-05 00:05:42] [INFO] Game initialized successfully
+[2025-11-05 00:05:42] [INFO] Starting game loop
+[2025-11-05 00:06:08] [INFO] Game ended successfully
+[2025-11-05 00:06:08] [INFO] Closing log file
+[2025-11-05 00:11:18] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:11:18] [INFO] === Cub3D Started ===
+[2025-11-05 00:11:18] [INFO] Map file: maps/map.cub
+[2025-11-05 00:11:18] [INFO] Initializing game...
+[2025-11-05 00:11:18] [INFO] SDL_image initialized successfully
+[2025-11-05 00:11:18] [INFO] Loading map from: 
+[2025-11-05 00:11:18] [ERROR] Error loading map: Could not open file
+[2025-11-05 00:11:18] [ERROR] Failed to load map from: 
+[2025-11-05 00:11:18] [FATAL] Failed to initialize game
+[2025-11-05 00:12:15] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:12:15] [INFO] === Cub3D Started ===
+[2025-11-05 00:12:15] [INFO] Map file: maps/map.cub
+[2025-11-05 00:12:15] [INFO] Initializing game...
+[2025-11-05 00:12:15] [INFO] SDL_image initialized successfully
+[2025-11-05 00:12:15] [INFO] Loading map from: 
+[2025-11-05 00:12:15] [ERROR] Error loading map: Could not open file
+[2025-11-05 00:12:15] [ERROR] Failed to load map from: 
+[2025-11-05 00:12:15] [FATAL] Failed to initialize game
+[2025-11-05 00:14:00] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:14:00] [INFO] === Cub3D Started ===
+[2025-11-05 00:14:00] [INFO] Map file: maps/map.cub
+[2025-11-05 00:14:00] [INFO] Initializing game...
+[2025-11-05 00:14:00] [INFO] SDL_image initialized successfully
+[2025-11-05 00:14:00] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:14:00] [INFO] Map dimensions: 61x75
+[2025-11-05 00:14:00] [INFO] Map validation passed
+[2025-11-05 00:14:00] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:14:00] [INFO] Map loaded successfully
+[2025-11-05 00:14:00] [INFO] Local player initialized
+[2025-11-05 00:14:00] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:14:00] [INFO] Initializing SDL renderer...
+[2025-11-05 00:14:00] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:14:00] [INFO] Renderer initialized successfully
+[2025-11-05 00:14:00] [INFO] Loading textures...
+[2025-11-05 00:14:00] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:14:00] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:14:00] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:14:13] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:14:13] [INFO] === Cub3D Started ===
+[2025-11-05 00:14:13] [INFO] Map file: maps/map.cub
+[2025-11-05 00:14:13] [INFO] Initializing game...
+[2025-11-05 00:14:13] [INFO] SDL_image initialized successfully
+[2025-11-05 00:14:13] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:14:13] [INFO] Map dimensions: 61x75
+[2025-11-05 00:14:13] [INFO] Map validation passed
+[2025-11-05 00:14:13] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:14:13] [INFO] Map loaded successfully
+[2025-11-05 00:14:13] [INFO] Local player initialized
+[2025-11-05 00:14:13] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:14:13] [INFO] Initializing SDL renderer...
+[2025-11-05 00:14:14] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:14:14] [INFO] Renderer initialized successfully
+[2025-11-05 00:14:14] [INFO] Loading textures...
+[2025-11-05 00:14:14] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:14:14] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:14:14] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:14:14] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:14:14] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:14:14] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:14:14] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:14:14] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:14:14] [INFO] All textures loaded successfully
+[2025-11-05 00:14:14] [INFO] All textures loaded successfully
+[2025-11-05 00:14:14] [INFO] Input handler initialized
+[2025-11-05 00:14:14] [INFO] ItemManager initialized with example items
+[2025-11-05 00:14:14] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:14:14] [INFO] Game initialization complete!
+[2025-11-05 00:14:14] [INFO] Game initialized successfully
+[2025-11-05 00:14:14] [INFO] Starting game loop
+[2025-11-05 00:14:23] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:14:23] [INFO] === Cub3D Started ===
+[2025-11-05 00:14:23] [INFO] Map file: maps/map.cub
+[2025-11-05 00:14:23] [INFO] Initializing game...
+[2025-11-05 00:14:23] [INFO] SDL_image initialized successfully
+[2025-11-05 00:14:23] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:14:23] [INFO] Map dimensions: 61x75
+[2025-11-05 00:14:23] [INFO] Map validation passed
+[2025-11-05 00:14:23] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:14:23] [INFO] Map loaded successfully
+[2025-11-05 00:14:23] [INFO] Local player initialized
+[2025-11-05 00:14:23] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:14:23] [INFO] Initializing SDL renderer...
+[2025-11-05 00:14:23] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:14:23] [INFO] Renderer initialized successfully
+[2025-11-05 00:14:23] [INFO] Loading textures...
+[2025-11-05 00:14:23] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:14:23] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:14:23] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:14:23] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:14:23] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:14:23] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:14:23] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:14:23] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:14:23] [INFO] All textures loaded successfully
+[2025-11-05 00:14:23] [INFO] All textures loaded successfully
+[2025-11-05 00:14:23] [INFO] Input handler initialized
+[2025-11-05 00:14:23] [INFO] ItemManager initialized with example items
+[2025-11-05 00:14:23] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:14:23] [INFO] Game initialization complete!
+[2025-11-05 00:14:23] [INFO] Game initialized successfully
+[2025-11-05 00:14:23] [INFO] Starting game loop
+[2025-11-05 00:14:30] [INFO] Camera detached from player
+[2025-11-05 00:14:54] [INFO] Camera attached to player
+[2025-11-05 00:14:58] [INFO] Camera detached from player
+[2025-11-05 00:15:00] [INFO] Camera attached to player
+[2025-11-05 00:15:03] [INFO] Game ended successfully
+[2025-11-05 00:15:03] [INFO] Closing log file
+[2025-11-05 00:19:47] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:19:47] [INFO] === Cub3D Started ===
+[2025-11-05 00:19:47] [INFO] Map file: maps/map.cub
+[2025-11-05 00:19:47] [INFO] Initializing game...
+[2025-11-05 00:19:47] [INFO] SDL_image initialized successfully
+[2025-11-05 00:19:47] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:19:47] [INFO] Map dimensions: 61x75
+[2025-11-05 00:19:47] [INFO] Map validation passed
+[2025-11-05 00:19:47] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:19:47] [INFO] Map loaded successfully
+[2025-11-05 00:19:47] [INFO] Local player initialized
+[2025-11-05 00:19:47] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:19:47] [INFO] Initializing SDL renderer...
+[2025-11-05 00:19:47] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:19:47] [INFO] Renderer initialized successfully
+[2025-11-05 00:19:47] [INFO] Loading textures...
+[2025-11-05 00:19:47] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:19:47] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:19:47] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:19:47] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:19:47] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:19:47] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:19:47] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:19:47] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:19:47] [INFO] All textures loaded successfully
+[2025-11-05 00:19:47] [INFO] All textures loaded successfully
+[2025-11-05 00:19:47] [INFO] Input handler initialized
+[2025-11-05 00:19:47] [INFO] ItemManager initialized with example items
+[2025-11-05 00:19:47] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:19:47] [INFO] Game initialization complete!
+[2025-11-05 00:19:47] [INFO] Game initialized successfully
+[2025-11-05 00:19:47] [INFO] Starting game loop
+[2025-11-05 00:19:52] [INFO] Camera detached from player
+[2025-11-05 00:20:04] [INFO] Game ended successfully
+[2025-11-05 00:20:04] [INFO] Closing log file
+[2025-11-05 00:24:09] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:24:09] [INFO] === Cub3D Started ===
+[2025-11-05 00:24:09] [INFO] Map file: maps/map.cub
+[2025-11-05 00:24:09] [INFO] Initializing game...
+[2025-11-05 00:24:09] [INFO] SDL_image initialized successfully
+[2025-11-05 00:24:09] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:24:09] [INFO] Map dimensions: 61x75
+[2025-11-05 00:24:09] [INFO] Map validation passed
+[2025-11-05 00:24:09] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:24:09] [INFO] Map loaded successfully
+[2025-11-05 00:24:09] [INFO] Local player initialized
+[2025-11-05 00:24:09] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:24:09] [INFO] Initializing SDL renderer...
+[2025-11-05 00:24:09] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:24:09] [INFO] Renderer initialized successfully
+[2025-11-05 00:24:09] [INFO] Loading textures...
+[2025-11-05 00:24:09] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:24:10] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:24:10] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:24:10] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:24:10] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:24:10] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:24:10] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:24:10] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:24:10] [INFO] All textures loaded successfully
+[2025-11-05 00:24:10] [INFO] All textures loaded successfully
+[2025-11-05 00:24:10] [INFO] Input handler initialized
+[2025-11-05 00:24:10] [INFO] ItemManager initialized with example items
+[2025-11-05 00:24:10] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:24:10] [INFO] Game initialization complete!
+[2025-11-05 00:24:10] [INFO] Game initialized successfully
+[2025-11-05 00:24:10] [INFO] Starting game loop
+[2025-11-05 00:24:15] [INFO] Game ended successfully
+[2025-11-05 00:24:15] [INFO] Closing log file
+[2025-11-05 00:24:37] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:24:37] [INFO] === Cub3D Started ===
+[2025-11-05 00:24:37] [INFO] Map file: maps/map.cub
+[2025-11-05 00:24:37] [INFO] Initializing game...
+[2025-11-05 00:24:37] [INFO] SDL_image initialized successfully
+[2025-11-05 00:24:37] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:24:37] [INFO] Map dimensions: 61x75
+[2025-11-05 00:24:37] [INFO] Map validation passed
+[2025-11-05 00:24:37] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:24:37] [INFO] Map loaded successfully
+[2025-11-05 00:24:37] [INFO] Local player initialized
+[2025-11-05 00:24:37] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:24:37] [INFO] Initializing SDL renderer...
+[2025-11-05 00:24:38] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:24:38] [INFO] Renderer initialized successfully
+[2025-11-05 00:24:38] [INFO] Loading textures...
+[2025-11-05 00:24:38] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:24:38] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:24:38] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:24:38] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:24:38] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:24:38] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:24:38] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:24:38] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:24:38] [INFO] All textures loaded successfully
+[2025-11-05 00:24:38] [INFO] All textures loaded successfully
+[2025-11-05 00:24:38] [INFO] Input handler initialized
+[2025-11-05 00:24:38] [INFO] ItemManager initialized with example items
+[2025-11-05 00:24:38] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:24:38] [INFO] Game initialization complete!
+[2025-11-05 00:24:38] [INFO] Game initialized successfully
+[2025-11-05 00:24:38] [INFO] Starting game loop
+[2025-11-05 00:24:51] [INFO] Game ended successfully
+[2025-11-05 00:24:51] [INFO] Closing log file
+[2025-11-05 00:26:14] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:26:14] [INFO] === Cub3D Started ===
+[2025-11-05 00:26:14] [INFO] Map file: maps/map.cub
+[2025-11-05 00:26:14] [INFO] Initializing game...
+[2025-11-05 00:26:14] [INFO] SDL_image initialized successfully
+[2025-11-05 00:26:14] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:26:14] [INFO] Map dimensions: 61x75
+[2025-11-05 00:26:14] [INFO] Map validation passed
+[2025-11-05 00:26:14] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:26:14] [INFO] Map loaded successfully
+[2025-11-05 00:26:14] [INFO] Local player initialized
+[2025-11-05 00:26:14] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:26:14] [INFO] Initializing SDL renderer...
+[2025-11-05 00:26:14] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:26:14] [INFO] Renderer initialized successfully
+[2025-11-05 00:26:14] [INFO] Loading textures...
+[2025-11-05 00:26:14] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:26:14] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:26:14] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:26:14] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:26:14] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:26:14] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:26:14] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:26:14] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:26:14] [INFO] All textures loaded successfully
+[2025-11-05 00:26:14] [INFO] All textures loaded successfully
+[2025-11-05 00:26:14] [INFO] Input handler initialized
+[2025-11-05 00:26:14] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-05 00:26:14] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:26:14] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-05 00:26:14] [INFO] Item added to manager: Key
+[2025-11-05 00:26:14] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-05 00:26:14] [INFO] Item added to manager: Treasure
+[2025-11-05 00:26:14] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-05 00:26:14] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:26:14] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-05 00:26:14] [INFO] Item added to manager: Treasure
+[2025-11-05 00:26:14] [INFO] Spawned 5 test items around player
+[2025-11-05 00:26:14] [INFO] Player at (5.000000, 2.000000)
+[2025-11-05 00:26:14] [INFO] ItemManager initialized with example items
+[2025-11-05 00:26:14] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-05 00:26:14] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-05 00:26:14] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-05 00:26:14] [INFO] Spawned 3 example players
+[2025-11-05 00:26:14] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:26:14] [INFO] Game initialization complete!
+[2025-11-05 00:26:14] [INFO] Game initialized successfully
+[2025-11-05 00:26:14] [INFO] Starting game loop
+[2025-11-05 00:26:17] [INFO] Player collected item: Health Pack
+[2025-11-05 00:26:17] [INFO] HealthPack collected! Healing: 25
+[2025-11-05 00:26:19] [INFO] Player collected item: Key
+[2025-11-05 00:26:19] [INFO] Key collected! ID: 1 for door: red_door
+[2025-11-05 00:26:19] [INFO] Player collected item: Treasure
+[2025-11-05 00:26:19] [INFO] Treasure collected! Points: 100
+[2025-11-05 00:26:22] [INFO] Game ended successfully
+[2025-11-05 00:26:22] [INFO] Closing log file
+[2025-11-05 00:30:18] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:30:18] [INFO] === Cub3D Started ===
+[2025-11-05 00:30:18] [INFO] Map file: maps/map.cub
+[2025-11-05 00:30:18] [INFO] Initializing game...
+[2025-11-05 00:30:18] [INFO] SDL_image initialized successfully
+[2025-11-05 00:30:18] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:30:18] [INFO] Map dimensions: 61x75
+[2025-11-05 00:30:18] [INFO] Map validation passed
+[2025-11-05 00:30:18] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:30:18] [INFO] Map loaded successfully
+[2025-11-05 00:30:18] [INFO] Local player initialized
+[2025-11-05 00:30:18] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:30:18] [INFO] Initializing SDL renderer...
+[2025-11-05 00:30:18] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:30:18] [INFO] Renderer initialized successfully
+[2025-11-05 00:30:18] [INFO] Loading textures...
+[2025-11-05 00:30:18] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:30:18] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:30:18] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:30:18] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:30:18] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:30:18] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:30:18] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:30:18] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:30:18] [INFO] All textures loaded successfully
+[2025-11-05 00:30:18] [INFO] All textures loaded successfully
+[2025-11-05 00:30:18] [INFO] Input handler initialized
+[2025-11-05 00:30:18] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-05 00:30:18] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:30:18] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-05 00:30:18] [INFO] Item added to manager: Key
+[2025-11-05 00:30:18] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-05 00:30:18] [INFO] Item added to manager: Treasure
+[2025-11-05 00:30:18] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-05 00:30:18] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:30:18] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-05 00:30:18] [INFO] Item added to manager: Treasure
+[2025-11-05 00:30:18] [INFO] Spawned 5 test items around player
+[2025-11-05 00:30:18] [INFO] Player at (5.000000, 2.000000)
+[2025-11-05 00:30:18] [INFO] ItemManager initialized with example items
+[2025-11-05 00:30:18] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-05 00:30:18] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-05 00:30:18] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-05 00:30:18] [INFO] Spawned 3 example players
+[2025-11-05 00:30:18] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:30:18] [INFO] Game initialization complete!
+[2025-11-05 00:30:18] [INFO] Game initialized successfully
+[2025-11-05 00:30:18] [INFO] Starting game loop
+[2025-11-05 00:30:21] [INFO] Player collected item: Treasure
+[2025-11-05 00:30:21] [INFO] Treasure collected! Points: 100
+[2025-11-05 00:30:25] [INFO] Player collected item: Health Pack
+[2025-11-05 00:30:25] [INFO] HealthPack collected! Healing: 25
+[2025-11-05 00:30:38] [INFO] Player collected item: Health Pack
+[2025-11-05 00:30:38] [INFO] HealthPack collected! Healing: 50
+[2025-11-05 00:30:46] [INFO] Game ended successfully
+[2025-11-05 00:30:46] [INFO] Closing log file
+[2025-11-05 00:34:45] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:34:45] [INFO] === Cub3D Started ===
+[2025-11-05 00:34:45] [INFO] Map file: maps/map.cub
+[2025-11-05 00:34:45] [INFO] Initializing game...
+[2025-11-05 00:34:45] [INFO] SDL_image initialized successfully
+[2025-11-05 00:34:45] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:34:45] [INFO] Map dimensions: 61x75
+[2025-11-05 00:34:45] [INFO] Map validation passed
+[2025-11-05 00:34:45] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:34:45] [INFO] Map loaded successfully
+[2025-11-05 00:34:45] [INFO] Local player initialized
+[2025-11-05 00:34:45] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:34:45] [INFO] Initializing SDL renderer...
+[2025-11-05 00:34:46] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:34:46] [INFO] Renderer initialized successfully
+[2025-11-05 00:34:46] [INFO] Loading textures...
+[2025-11-05 00:34:46] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:34:46] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:34:46] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:34:46] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:34:46] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:34:46] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:34:46] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:34:46] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:34:46] [INFO] All textures loaded successfully
+[2025-11-05 00:34:46] [INFO] All textures loaded successfully
+[2025-11-05 00:34:46] [INFO] Input handler initialized
+[2025-11-05 00:34:46] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-05 00:34:46] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:34:46] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-05 00:34:46] [INFO] Item added to manager: Key
+[2025-11-05 00:34:46] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-05 00:34:46] [INFO] Item added to manager: Treasure
+[2025-11-05 00:34:46] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-05 00:34:46] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:34:46] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-05 00:34:46] [INFO] Item added to manager: Treasure
+[2025-11-05 00:34:46] [INFO] Spawned 5 test items around player
+[2025-11-05 00:34:46] [INFO] Player at (5.000000, 2.000000)
+[2025-11-05 00:34:46] [INFO] ItemManager initialized with example items
+[2025-11-05 00:34:46] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-05 00:34:46] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-05 00:34:46] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-05 00:34:46] [INFO] Spawned 3 example players
+[2025-11-05 00:34:46] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:34:46] [INFO] Game initialization complete!
+[2025-11-05 00:34:46] [INFO] Game initialized successfully
+[2025-11-05 00:34:46] [INFO] Starting game loop
+[2025-11-05 00:34:49] [INFO] Player collected item: Health Pack
+[2025-11-05 00:34:49] [INFO] HealthPack collected! Healing: 25
+[2025-11-05 00:34:53] [INFO] Game ended successfully
+[2025-11-05 00:34:53] [INFO] Closing log file
+[2025-11-05 00:44:51] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:44:51] [INFO] === Cub3D Started ===
+[2025-11-05 00:44:51] [INFO] Map file: maps/map.cub
+[2025-11-05 00:44:51] [INFO] Initializing game...
+[2025-11-05 00:44:51] [INFO] SDL_image initialized successfully
+[2025-11-05 00:44:51] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:44:51] [INFO] Map dimensions: 61x75
+[2025-11-05 00:44:51] [INFO] Map validation passed
+[2025-11-05 00:44:51] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:44:51] [INFO] Map loaded successfully
+[2025-11-05 00:44:51] [INFO] Local player initialized
+[2025-11-05 00:44:51] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:44:51] [INFO] Initializing SDL renderer...
+[2025-11-05 00:44:51] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:44:51] [INFO] Renderer initialized successfully
+[2025-11-05 00:44:51] [INFO] Loading textures...
+[2025-11-05 00:44:51] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:44:51] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:44:51] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:44:51] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:44:51] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:44:51] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:44:51] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:44:51] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:44:51] [INFO] All textures loaded successfully
+[2025-11-05 00:44:51] [INFO] All textures loaded successfully
+[2025-11-05 00:44:51] [INFO] Input handler initialized
+[2025-11-05 00:44:51] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-05 00:44:51] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:44:51] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-05 00:44:51] [INFO] Item added to manager: Key
+[2025-11-05 00:44:51] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-05 00:44:51] [INFO] Item added to manager: Treasure
+[2025-11-05 00:44:51] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-05 00:44:51] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:44:51] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-05 00:44:51] [INFO] Item added to manager: Treasure
+[2025-11-05 00:44:51] [INFO] Spawned 5 test items around player
+[2025-11-05 00:44:51] [INFO] Player at (5.000000, 2.000000)
+[2025-11-05 00:44:51] [INFO] ItemManager initialized with example items
+[2025-11-05 00:44:51] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-05 00:44:51] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-05 00:44:51] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-05 00:44:51] [INFO] Spawned 3 example players
+[2025-11-05 00:44:51] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:44:51] [INFO] Game initialization complete!
+[2025-11-05 00:44:51] [INFO] Game initialized successfully
+[2025-11-05 00:44:51] [INFO] Starting game loop
+[2025-11-05 00:44:55] [INFO] Player collected item: Treasure
+[2025-11-05 00:44:55] [INFO] Treasure collected! Points: 100
+[2025-11-05 00:45:00] [INFO] Player collected item: Health Pack
+[2025-11-05 00:45:00] [INFO] HealthPack collected! Healing: 25
+[2025-11-05 00:45:08] [INFO] Game ended successfully
+[2025-11-05 00:45:08] [INFO] Closing log file
+[2025-11-05 00:49:39] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:49:39] [INFO] === Cub3D Started ===
+[2025-11-05 00:49:39] [INFO] Map file: maps/map.cub
+[2025-11-05 00:49:39] [INFO] Initializing game...
+[2025-11-05 00:49:39] [INFO] SDL_image initialized successfully
+[2025-11-05 00:49:39] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:49:39] [INFO] Map dimensions: 61x75
+[2025-11-05 00:49:39] [INFO] Map validation passed
+[2025-11-05 00:49:39] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:49:39] [INFO] Map loaded successfully
+[2025-11-05 00:49:39] [INFO] Local player initialized
+[2025-11-05 00:49:39] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:49:39] [INFO] Initializing SDL renderer...
+[2025-11-05 00:49:39] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:49:39] [INFO] Renderer initialized successfully
+[2025-11-05 00:49:39] [INFO] Loading textures...
+[2025-11-05 00:49:39] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:49:39] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:49:39] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:49:39] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:49:39] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:49:39] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:49:39] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:49:39] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:49:39] [INFO] All textures loaded successfully
+[2025-11-05 00:49:39] [INFO] All textures loaded successfully
+[2025-11-05 00:49:39] [INFO] Input handler initialized
+[2025-11-05 00:49:39] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-05 00:49:39] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:49:39] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-05 00:49:39] [INFO] Item added to manager: Key
+[2025-11-05 00:49:39] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-05 00:49:39] [INFO] Item added to manager: Treasure
+[2025-11-05 00:49:39] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-05 00:49:39] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:49:39] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-05 00:49:39] [INFO] Item added to manager: Treasure
+[2025-11-05 00:49:39] [INFO] Spawned 5 test items around player
+[2025-11-05 00:49:39] [INFO] Player at (5.000000, 2.000000)
+[2025-11-05 00:49:39] [INFO] ItemManager initialized with example items
+[2025-11-05 00:49:39] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-05 00:49:39] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-05 00:49:39] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-05 00:49:39] [INFO] Spawned 3 example players
+[2025-11-05 00:49:39] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:49:39] [INFO] Game initialization complete!
+[2025-11-05 00:49:39] [INFO] Game initialized successfully
+[2025-11-05 00:49:39] [INFO] Starting game loop
+[2025-11-05 00:49:44] [INFO] Player collected item: Health Pack
+[2025-11-05 00:49:44] [INFO] HealthPack collected! Healing: 25
+[2025-11-05 00:49:45] [INFO] Player collected item: Treasure
+[2025-11-05 00:49:45] [INFO] Treasure collected! Points: 100
+[2025-11-05 00:49:49] [INFO] Game ended successfully
+[2025-11-05 00:49:49] [INFO] Closing log file
+[2025-11-05 00:51:21] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:51:21] [INFO] === Cub3D Started ===
+[2025-11-05 00:51:21] [INFO] Map file: maps/map.cub
+[2025-11-05 00:51:21] [INFO] Initializing game...
+[2025-11-05 00:51:21] [INFO] SDL_image initialized successfully
+[2025-11-05 00:51:21] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:51:21] [INFO] Map dimensions: 61x75
+[2025-11-05 00:51:21] [INFO] Map validation passed
+[2025-11-05 00:51:21] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:51:21] [INFO] Map loaded successfully
+[2025-11-05 00:51:21] [INFO] Local player initialized
+[2025-11-05 00:51:21] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:51:21] [INFO] Initializing SDL renderer...
+[2025-11-05 00:51:21] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:51:21] [INFO] Renderer initialized successfully
+[2025-11-05 00:51:21] [INFO] Loading textures...
+[2025-11-05 00:51:21] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:51:21] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:51:21] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:51:21] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:51:21] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:51:21] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:51:21] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:51:21] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:51:21] [INFO] All textures loaded successfully
+[2025-11-05 00:51:21] [INFO] All textures loaded successfully
+[2025-11-05 00:51:21] [INFO] Input handler initialized
+[2025-11-05 00:51:21] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-05 00:51:21] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:51:21] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-05 00:51:21] [INFO] Item added to manager: Key
+[2025-11-05 00:51:21] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-05 00:51:21] [INFO] Item added to manager: Treasure
+[2025-11-05 00:51:21] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-05 00:51:21] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:51:21] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-05 00:51:21] [INFO] Item added to manager: Treasure
+[2025-11-05 00:51:21] [INFO] Spawned 5 test items around player
+[2025-11-05 00:51:21] [INFO] Player at (5.000000, 2.000000)
+[2025-11-05 00:51:21] [INFO] ItemManager initialized with example items
+[2025-11-05 00:51:21] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-05 00:51:21] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-05 00:51:21] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-05 00:51:21] [INFO] Spawned 3 example players
+[2025-11-05 00:51:21] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:51:21] [INFO] Game initialization complete!
+[2025-11-05 00:51:21] [INFO] Game initialized successfully
+[2025-11-05 00:51:21] [INFO] Starting game loop
+[2025-11-05 00:51:26] [INFO] Player collected item: Treasure
+[2025-11-05 00:51:26] [INFO] Treasure collected! Points: 100
+[2025-11-05 00:51:29] [INFO] Game ended successfully
+[2025-11-05 00:51:29] [INFO] Closing log file
+[2025-11-05 00:54:30] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:54:30] [INFO] === Cub3D Started ===
+[2025-11-05 00:54:30] [INFO] Map file: maps/map.cub
+[2025-11-05 00:54:30] [INFO] Initializing game...
+[2025-11-05 00:54:30] [INFO] SDL_image initialized successfully
+[2025-11-05 00:54:30] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:54:30] [INFO] Map dimensions: 61x75
+[2025-11-05 00:54:30] [INFO] Map validation passed
+[2025-11-05 00:54:30] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:54:30] [INFO] Map loaded successfully
+[2025-11-05 00:54:30] [INFO] Local player initialized
+[2025-11-05 00:54:30] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:54:30] [INFO] Initializing SDL renderer...
+[2025-11-05 00:54:30] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:54:30] [INFO] Renderer initialized successfully
+[2025-11-05 00:54:30] [INFO] Loading textures...
+[2025-11-05 00:54:30] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:54:30] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:54:30] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:54:30] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:54:30] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:54:30] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:54:30] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:54:30] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:54:30] [INFO] All textures loaded successfully
+[2025-11-05 00:54:30] [INFO] All textures loaded successfully
+[2025-11-05 00:54:30] [INFO] Input handler initialized
+[2025-11-05 00:54:30] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-05 00:54:30] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:54:30] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-05 00:54:30] [INFO] Item added to manager: Key
+[2025-11-05 00:54:30] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-05 00:54:30] [INFO] Item added to manager: Treasure
+[2025-11-05 00:54:30] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-05 00:54:30] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:54:30] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-05 00:54:30] [INFO] Item added to manager: Treasure
+[2025-11-05 00:54:30] [INFO] Spawned 5 test items around player
+[2025-11-05 00:54:30] [INFO] Player at (5.000000, 2.000000)
+[2025-11-05 00:54:30] [INFO] ItemManager initialized with example items
+[2025-11-05 00:54:30] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-05 00:54:30] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-05 00:54:30] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-05 00:54:30] [INFO] Spawned 3 example players
+[2025-11-05 00:54:30] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:54:30] [INFO] Game initialization complete!
+[2025-11-05 00:54:30] [INFO] Game initialized successfully
+[2025-11-05 00:54:30] [INFO] Starting game loop
+[2025-11-05 00:54:36] [INFO] Player collected item: Treasure
+[2025-11-05 00:54:36] [INFO] Treasure collected! Points: 100
+[2025-11-05 00:54:41] [INFO] Player collected item: Health Pack
+[2025-11-05 00:54:41] [INFO] HealthPack collected! Healing: 25
+[2025-11-05 00:55:49] [INFO] Game ended successfully
+[2025-11-05 00:55:49] [INFO] Closing log file
+[2025-11-05 00:57:05] [INFO] Log file opened: cub3d.log
+[2025-11-05 00:57:05] [INFO] === Cub3D Started ===
+[2025-11-05 00:57:05] [INFO] Map file: maps/map.cub
+[2025-11-05 00:57:05] [INFO] Initializing game...
+[2025-11-05 00:57:05] [INFO] SDL_image initialized successfully
+[2025-11-05 00:57:05] [INFO] Loading map from: maps/map.cub
+[2025-11-05 00:57:05] [INFO] Map dimensions: 61x75
+[2025-11-05 00:57:05] [INFO] Map validation passed
+[2025-11-05 00:57:05] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-05 00:57:05] [INFO] Map loaded successfully
+[2025-11-05 00:57:05] [INFO] Local player initialized
+[2025-11-05 00:57:05] [INFO] Camera initialized and attached to local player
+[2025-11-05 00:57:05] [INFO] Initializing SDL renderer...
+[2025-11-05 00:57:05] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-05 00:57:05] [INFO] Renderer initialized successfully
+[2025-11-05 00:57:05] [INFO] Loading textures...
+[2025-11-05 00:57:05] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-05 00:57:05] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-05 00:57:05] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-05 00:57:05] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-05 00:57:05] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-05 00:57:05] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-05 00:57:05] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-05 00:57:05] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-05 00:57:05] [INFO] All textures loaded successfully
+[2025-11-05 00:57:05] [INFO] All textures loaded successfully
+[2025-11-05 00:57:05] [INFO] Input handler initialized
+[2025-11-05 00:57:05] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-05 00:57:05] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:57:05] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-05 00:57:05] [INFO] Item added to manager: Key
+[2025-11-05 00:57:05] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-05 00:57:05] [INFO] Item added to manager: Treasure
+[2025-11-05 00:57:05] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-05 00:57:05] [INFO] Item added to manager: Health Pack
+[2025-11-05 00:57:05] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-05 00:57:05] [INFO] Item added to manager: Treasure
+[2025-11-05 00:57:05] [INFO] Spawned 5 test items around player
+[2025-11-05 00:57:05] [INFO] Player at (5.000000, 2.000000)
+[2025-11-05 00:57:05] [INFO] ItemManager initialized with example items
+[2025-11-05 00:57:05] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-05 00:57:05] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-05 00:57:05] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-05 00:57:05] [INFO] Spawned 3 example players
+[2025-11-05 00:57:05] [INFO] PlayerManager initialized with example players
+[2025-11-05 00:57:05] [INFO] Game initialization complete!
+[2025-11-05 00:57:05] [INFO] Game initialized successfully
+[2025-11-05 00:57:05] [INFO] Starting game loop
+[2025-11-05 00:57:17] [INFO] Game ended successfully
+[2025-11-05 00:57:17] [INFO] Closing log file
+[2025-11-16 18:17:36] [INFO] Log file opened: cub3d.log
+[2025-11-16 18:17:36] [INFO] === Cub3D Started ===
+[2025-11-16 18:17:36] [INFO] Map file: maps/map.cub
+[2025-11-16 18:17:36] [INFO] Initializing game...
+[2025-11-16 18:17:36] [INFO] SDL_image initialized successfully
+[2025-11-16 18:17:36] [INFO] Loading map from: maps/map.cub
+[2025-11-16 18:17:36] [INFO] Map dimensions: 61x75
+[2025-11-16 18:17:36] [INFO] Map validation passed
+[2025-11-16 18:17:36] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-16 18:17:36] [INFO] Map loaded successfully
+[2025-11-16 18:17:36] [INFO] Local player initialized
+[2025-11-16 18:17:36] [INFO] Camera initialized and attached to local player
+[2025-11-16 18:17:36] [INFO] Initializing SDL renderer...
+[2025-11-16 18:17:36] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-16 18:17:36] [INFO] Renderer initialized successfully
+[2025-11-16 18:17:36] [INFO] Loading textures...
+[2025-11-16 18:17:36] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-16 18:17:36] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-16 18:17:36] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-16 18:17:36] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-16 18:17:36] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-16 18:17:36] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-16 18:17:36] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-16 18:17:36] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-16 18:17:36] [INFO] All textures loaded successfully
+[2025-11-16 18:17:36] [INFO] All textures loaded successfully
+[2025-11-16 18:17:36] [INFO] Input handler initialized
+[2025-11-16 18:17:36] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-16 18:17:36] [INFO] Item added to manager: Health Pack
+[2025-11-16 18:17:36] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-16 18:17:36] [INFO] Item added to manager: Key
+[2025-11-16 18:17:36] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-16 18:17:36] [INFO] Item added to manager: Treasure
+[2025-11-16 18:17:36] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-16 18:17:36] [INFO] Item added to manager: Health Pack
+[2025-11-16 18:17:36] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-16 18:17:36] [INFO] Item added to manager: Treasure
+[2025-11-16 18:17:36] [INFO] Spawned 5 test items around player
+[2025-11-16 18:17:36] [INFO] Player at (5.000000, 2.000000)
+[2025-11-16 18:17:36] [INFO] ItemManager initialized with example items
+[2025-11-16 18:17:36] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-16 18:17:36] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-16 18:17:36] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-16 18:17:36] [INFO] Spawned 3 example players
+[2025-11-16 18:17:36] [INFO] PlayerManager initialized with example players
+[2025-11-16 18:17:36] [INFO] Game initialization complete!
+[2025-11-16 18:17:36] [INFO] Game initialized successfully
+[2025-11-16 18:17:36] [INFO] Starting game loop
+[2025-11-16 18:17:42] [INFO] Player collected item: Health Pack
+[2025-11-16 18:17:42] [INFO] HealthPack collected! Healing: 25
+[2025-11-16 18:17:46] [INFO] Player collected item: Treasure
+[2025-11-16 18:17:46] [INFO] Treasure collected! Points: 100
+[2025-11-16 18:17:57] [INFO] Player collected item: Health Pack
+[2025-11-16 18:17:57] [INFO] HealthPack collected! Healing: 50
+[2025-11-16 18:17:58] [INFO] Player collected item: Key
+[2025-11-16 18:17:58] [INFO] Key collected! ID: 1 for door: red_door
+[2025-11-16 18:18:04] [INFO] Game ended successfully
+[2025-11-16 18:18:04] [INFO] Closing log file
+[2025-11-16 18:22:18] [INFO] Log file opened: cub3d.log
+[2025-11-16 18:22:18] [INFO] === Cub3D Started ===
+[2025-11-16 18:22:18] [INFO] Map file: maps/map.cub
+[2025-11-16 18:22:18] [INFO] Initializing game...
+[2025-11-16 18:22:18] [INFO] SDL_image initialized successfully
+[2025-11-16 18:22:18] [INFO] Loading map from: maps/map.cub
+[2025-11-16 18:22:18] [INFO] Map dimensions: 61x75
+[2025-11-16 18:22:18] [INFO] Map validation passed
+[2025-11-16 18:22:18] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-16 18:22:18] [INFO] Map loaded successfully
+[2025-11-16 18:22:18] [INFO] Local player initialized
+[2025-11-16 18:22:18] [INFO] Camera initialized and attached to local player
+[2025-11-16 18:22:18] [INFO] Initializing SDL renderer...
+[2025-11-16 18:22:18] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-16 18:22:18] [INFO] Renderer initialized successfully
+[2025-11-16 18:22:18] [INFO] Loading textures...
+[2025-11-16 18:22:18] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-16 18:22:18] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-16 18:22:18] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-16 18:22:18] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-16 18:22:18] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-16 18:22:18] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-16 18:22:18] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-16 18:22:18] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-16 18:22:18] [INFO] All textures loaded successfully
+[2025-11-16 18:22:18] [INFO] All textures loaded successfully
+[2025-11-16 18:22:18] [INFO] Input handler initialized
+[2025-11-16 18:22:18] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-16 18:22:18] [INFO] Item added to manager: Health Pack
+[2025-11-16 18:22:18] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-16 18:22:18] [INFO] Item added to manager: Key
+[2025-11-16 18:22:18] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-16 18:22:18] [INFO] Item added to manager: Treasure
+[2025-11-16 18:22:18] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-16 18:22:18] [INFO] Item added to manager: Health Pack
+[2025-11-16 18:22:18] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-16 18:22:18] [INFO] Item added to manager: Treasure
+[2025-11-16 18:22:18] [INFO] Spawned 5 test items around player
+[2025-11-16 18:22:18] [INFO] Player at (5.000000, 2.000000)
+[2025-11-16 18:22:18] [INFO] ItemManager initialized with example items
+[2025-11-16 18:22:18] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-16 18:22:18] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-16 18:22:18] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-16 18:22:18] [INFO] Spawned 3 example players
+[2025-11-16 18:22:18] [INFO] PlayerManager initialized with example players
+[2025-11-16 18:22:18] [INFO] Game initialization complete!
+[2025-11-16 18:22:18] [INFO] Game initialized successfully
+[2025-11-16 18:22:18] [INFO] Starting game loop
+[2025-11-16 18:22:20] [INFO] Game ended successfully
+[2025-11-16 18:22:20] [INFO] Closing log file
+[2025-11-16 18:33:25] [INFO] Log file opened: cub3d.log
+[2025-11-16 18:33:25] [INFO] === Cub3D Started ===
+[2025-11-16 18:33:25] [INFO] Map file: maps/map.cub
+[2025-11-16 18:33:25] [INFO] Initializing game...
+[2025-11-16 18:33:25] [INFO] SDL_image initialized successfully
+[2025-11-16 18:33:25] [INFO] Loading map from: maps/map.cub
+[2025-11-16 18:33:25] [INFO] Map dimensions: 61x75
+[2025-11-16 18:33:25] [INFO] Map validation passed
+[2025-11-16 18:33:25] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-16 18:33:25] [INFO] Map loaded successfully
+[2025-11-16 18:33:25] [INFO] Local player initialized
+[2025-11-16 18:33:25] [INFO] Camera initialized and attached to local player
+[2025-11-16 18:33:25] [INFO] Initializing SDL renderer...
+[2025-11-16 18:33:25] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-16 18:33:25] [INFO] Renderer initialized successfully
+[2025-11-16 18:33:25] [INFO] Loading textures...
+[2025-11-16 18:33:25] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-16 18:33:25] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-16 18:33:25] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-16 18:33:25] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-16 18:33:25] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-16 18:33:25] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-16 18:33:25] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-16 18:33:25] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-16 18:33:25] [INFO] All textures loaded successfully
+[2025-11-16 18:33:25] [INFO] All textures loaded successfully
+[2025-11-16 18:33:25] [INFO] Input handler initialized
+[2025-11-16 18:33:25] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-16 18:33:25] [INFO] Item added to manager: Health Pack
+[2025-11-16 18:33:25] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-16 18:33:25] [INFO] Item added to manager: Key
+[2025-11-16 18:33:25] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-16 18:33:25] [INFO] Item added to manager: Treasure
+[2025-11-16 18:33:25] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-16 18:33:25] [INFO] Item added to manager: Health Pack
+[2025-11-16 18:33:25] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-16 18:33:25] [INFO] Item added to manager: Treasure
+[2025-11-16 18:33:25] [INFO] Spawned 5 test items around player
+[2025-11-16 18:33:25] [INFO] Player at (5.000000, 2.000000)
+[2025-11-16 18:33:25] [INFO] ItemManager initialized with example items
+[2025-11-16 18:33:25] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-16 18:33:25] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-16 18:33:25] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-16 18:33:25] [INFO] Spawned 3 example players
+[2025-11-16 18:33:25] [INFO] PlayerManager initialized with example players
+[2025-11-16 18:33:25] [INFO] Game initialization complete!
+[2025-11-16 18:33:25] [INFO] Game initialized successfully
+[2025-11-16 18:33:25] [INFO] Starting game loop
+[2025-11-16 18:33:30] [INFO] Player collected item: Health Pack
+[2025-11-16 18:33:30] [INFO] HealthPack collected! Healing: 25
+[2025-11-16 18:33:35] [INFO] Player collected item: Health Pack
+[2025-11-16 18:33:35] [INFO] HealthPack collected! Healing: 50
+[2025-11-16 18:33:44] [INFO] Player collected item: Treasure
+[2025-11-16 18:33:44] [INFO] Treasure collected! Points: 100
+[2025-11-16 18:33:52] [INFO] Game ended successfully
+[2025-11-16 18:33:52] [INFO] Closing log file
+[2025-11-16 18:36:55] [INFO] Log file opened: cub3d.log
+[2025-11-16 18:36:55] [INFO] === Cub3D Started ===
+[2025-11-16 18:36:55] [INFO] Map file: maps/map.cub
+[2025-11-16 18:36:55] [INFO] Initializing game...
+[2025-11-16 18:36:55] [INFO] SDL_image initialized successfully
+[2025-11-16 18:36:55] [INFO] Loading map from: maps/map.cub
+[2025-11-16 18:36:55] [INFO] Map dimensions: 61x75
+[2025-11-16 18:36:55] [INFO] Map validation passed
+[2025-11-16 18:36:55] [INFO] Player spawn found at (5, 2) facing S
+[2025-11-16 18:36:55] [INFO] Map loaded successfully
+[2025-11-16 18:36:55] [INFO] Local player initialized
+[2025-11-16 18:36:55] [INFO] Camera initialized and attached to local player
+[2025-11-16 18:36:55] [INFO] Initializing SDL renderer...
+[2025-11-16 18:36:56] [INFO] Renderer initialized successfully: 1000x1000
+[2025-11-16 18:36:56] [INFO] Renderer initialized successfully
+[2025-11-16 18:36:56] [INFO] Loading textures...
+[2025-11-16 18:36:56] [INFO] Loading north texture: ./textures/bluestone.png
+[2025-11-16 18:36:56] [INFO] Loaded texture: ./textures/bluestone.png (1024x1024)
+[2025-11-16 18:36:56] [INFO] Loading south texture: ./textures/purplestone.png
+[2025-11-16 18:36:56] [INFO] Loaded texture: ./textures/purplestone.png (64x64)
+[2025-11-16 18:36:56] [INFO] Loading east texture: ./textures/pillar.png
+[2025-11-16 18:36:56] [INFO] Loaded texture: ./textures/pillar.png (64x64)
+[2025-11-16 18:36:56] [INFO] Loading west texture: ./textures/wall_3.png
+[2025-11-16 18:36:56] [INFO] Loaded texture: ./textures/wall_3.png (64x64)
+[2025-11-16 18:36:56] [INFO] All textures loaded successfully
+[2025-11-16 18:36:56] [INFO] All textures loaded successfully
+[2025-11-16 18:36:56] [INFO] Input handler initialized
+[2025-11-16 18:36:56] [INFO] HealthPack created at (6.500000, 2.000000) healing 25
+[2025-11-16 18:36:56] [INFO] Item added to manager: Health Pack
+[2025-11-16 18:36:56] [INFO] Key created at (5.000000, 3.500000) for door: red_door
+[2025-11-16 18:36:56] [INFO] Item added to manager: Key
+[2025-11-16 18:36:56] [INFO] Treasure created at (3.500000, 2.000000) worth 100 points
+[2025-11-16 18:36:56] [INFO] Item added to manager: Treasure
+[2025-11-16 18:36:56] [INFO] HealthPack created at (5.000000, 0.500000) healing 50
+[2025-11-16 18:36:56] [INFO] Item added to manager: Health Pack
+[2025-11-16 18:36:56] [INFO] Treasure created at (7.000000, 4.000000) worth 500 points
+[2025-11-16 18:36:56] [INFO] Item added to manager: Treasure
+[2025-11-16 18:36:56] [INFO] Spawned 5 test items around player
+[2025-11-16 18:36:56] [INFO] Player at (5.000000, 2.000000)
+[2025-11-16 18:36:56] [INFO] ItemManager initialized with example items
+[2025-11-16 18:36:56] [INFO] Player added: RedBot (ID: 1) Color: RGB(255,0,0)
+[2025-11-16 18:36:56] [INFO] Player added: BlueBot (ID: 2) Color: RGB(0,0,255)
+[2025-11-16 18:36:56] [INFO] Player added: GreenBot (ID: 3) Color: RGB(0,255,0)
+[2025-11-16 18:36:56] [INFO] Spawned 3 example players
+[2025-11-16 18:36:56] [INFO] PlayerManager initialized with example players
+[2025-11-16 18:36:56] [INFO] Game initialization complete!
+[2025-11-16 18:36:56] [INFO] Game initialized successfully
+[2025-11-16 18:36:56] [INFO] Starting game loop
+[2025-11-16 18:36:58] [INFO] Player collected item: Treasure
+[2025-11-16 18:36:58] [INFO] Treasure collected! Points: 100
+[2025-11-16 18:36:59] [INFO] Player collected item: Health Pack
+[2025-11-16 18:36:59] [INFO] HealthPack collected! Healing: 50
+[2025-11-16 18:36:59] [INFO] Player collected item: Health Pack
+[2025-11-16 18:36:59] [INFO] HealthPack collected! Healing: 25
+[2025-11-16 18:37:14] [INFO] Game ended successfully
+[2025-11-16 18:37:14] [INFO] Closing log file

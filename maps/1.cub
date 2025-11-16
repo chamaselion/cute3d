@@ -1,0 +1,12 @@
+NO ./textures/bluestone.png
+SO ./textures/purplestone.png
+WE ./textures/wall_3.png
+EA ./textures/pillar.png
+F 80,0,0
+C 10,10,30
+
+11111111111
+10000000001
+10000000001
+10000N00001
+11111111111
