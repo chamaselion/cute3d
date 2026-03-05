@@ -1,7 +1,7 @@
 # cut3d
 
 `cut3d` is the C++ evolution of the original [42_cub3d](https://github.com/chamaselion/42_cub3d) project included in this repository.
-The original version ([42_cub3d](https://github.com/chamaselion/42_cub3d)) was built under strict 42 school constraints; this version intentionally removes many of those constraints to move toward a reusable raycasting engine.
+The original version was built under strict 42 school constraints; this version intentionally removes many of those constraints to move toward a reusable raycasting engine.
 
 ## Status
 
